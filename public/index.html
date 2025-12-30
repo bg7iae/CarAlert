@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>挪车通知</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <h1>🚗 挪车通知</h1>
+                <p>请输入需要挪车的车牌号</p>
+            </div>
+            
+            <form id="notifyForm" class="form">
+                <div class="province-grid">
+                    <button type="button" class="province-btn" data-province="京">京</button>
+                    <button type="button" class="province-btn" data-province="津">津</button>
+                    <button type="button" class="province-btn" data-province="沪">沪</button>
+                    <button type="button" class="province-btn" data-province="渝">渝</button>
+                    <button type="button" class="province-btn" data-province="冀">冀</button>
+                    <button type="button" class="province-btn" data-province="豫">豫</button>
+                    <button type="button" class="province-btn" data-province="云">云</button>
+                    <button type="button" class="province-btn" data-province="辽">辽</button>
+                    <button type="button" class="province-btn" data-province="黑">黑</button>
+                    <button type="button" class="province-btn" data-province="湘">湘</button>
+                    <button type="button" class="province-btn" data-province="皖">皖</button>
+                    <button type="button" class="province-btn" data-province="鲁">鲁</button>
+                    <button type="button" class="province-btn" data-province="新">新</button>
+                    <button type="button" class="province-btn" data-province="苏">苏</button>
+                    <button type="button" class="province-btn" data-province="浙">浙</button>
+                    <button type="button" class="province-btn" data-province="赣">赣</button>
+                    <button type="button" class="province-btn" data-province="鄂">鄂</button>
+                    <button type="button" class="province-btn" data-province="桂">桂</button>
+                    <button type="button" class="province-btn" data-province="甘">甘</button>
+                    <button type="button" class="province-btn" data-province="晋">晋</button>
+                    <button type="button" class="province-btn" data-province="蒙">蒙</button>
+                    <button type="button" class="province-btn" data-province="陕">陕</button>
+                    <button type="button" class="province-btn" data-province="吉">吉</button>
+                    <button type="button" class="province-btn" data-province="闽">闽</button>
+                    <button type="button" class="province-btn" data-province="贵">贵</button>
+                    <button type="button" class="province-btn" data-province="粤">粤</button>
+                    <button type="button" class="province-btn" data-province="青">青</button>
+                    <button type="button" class="province-btn" data-province="藏">藏</button>
+                    <button type="button" class="province-btn" data-province="川">川</button>
+                    <button type="button" class="province-btn" data-province="宁">宁</button>
+                    <button type="button" class="province-btn" data-province="琼">琼</button>
+                </div>
+                
+                <div class="license-plate-input">
+                    <div class="province-display" id="provinceDisplay">粤</div>
+                    <input 
+                        type="text" 
+                        id="plateNumber" 
+                        placeholder="B12345"
+                        maxlength="6"
+                        required
+                    >
+                </div>
+                
+                <div class="input-group">
+                    <input
+                        type="tel"
+                        id="contactPhone"
+                        placeholder="选填：联系方式（手机，11位数字）"
+                        maxlength="11"
+                    >
+                </div>
+                
+                <button type="submit" id="submitBtn" class="submit-btn">
+                    <span class="btn-text">发送通知</span>
+                    <div class="loading" style="display: none;"></div>
+                </button>
+            </form>
+            
+            <div id="message" class="message" style="display: none;"></div>
+        </div>
+        
+        <div class="footer">
+            <p>系统将向车主发送通知，请稍候。</p>
+            <a href="https://gcode.biggor999.com" target="_blank" class="qrcode-link">📱 生成二维码</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

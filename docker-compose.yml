@@ -1,0 +1,19 @@
+services:
+  caralert:
+    build:
+      context: .
+    container_name: caralert
+    ports:
+      - "${PORT}:${PORT}"
+    environment:
+      - NODE_ENV=production
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./server.js:/app/server.js
+      - ./public:/app/public
+    restart: unless-stopped
+
+volumes:
+  data:
